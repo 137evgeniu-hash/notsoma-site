@@ -32,7 +32,7 @@
     <main class="wrap doc">
       <h1>Privacy Policy</h1>
       <p class="meta">
-        Last updated: December 24, 2026 · App: <strong>NotSoma: Screen Time &amp; Focus</strong>
+        Last updated: December 25, 2026 · App: <strong>NotSoma: Screen Time &amp; Focus</strong>
         (<code>com.appsolvik.notsoma</code>) · Developer: <strong>Appsolvik</strong> · Contact:
         <a href="mailto:support@notsoma.com">support@notsoma.com</a>
       </p>
@@ -145,8 +145,57 @@
       </table>
       <p>
         Even in NotSoma Family mode, your installed app lists, Screen Time tokens, step counts,
-        barcodes/photos, PIN codes, and GPS coordinates are <strong>never</strong> transmitted.
+        PIN codes, and GPS coordinates are <strong>never</strong> transmitted.
       </p>
+
+      <h2>3.1 Optional Photo Quests &amp; AI Verification (Opt-In Only)</h2>
+      <p>
+        NotSoma includes an optional <strong>Photo Quests</strong> feature for household tasks
+        (e.g. making a bed, tidying a desk). By default, verification is set to
+        <strong>Manual Review</strong> inside your linked NotSoma Family pair — no AI service is
+        called unless you explicitly opt in.
+      </p>
+      <ul>
+        <li>
+          <strong>Explicit Opt-In &amp; Provider Disclosure:</strong> Enabling automatic AI
+          verification requires explicit parent/adult acceptance on a dedicated consent screen
+          (protected by your Trust Lock PIN if enabled). Automatic checks are processed via
+          <strong>Google Gemini API (Paid Tier)</strong> through our encrypted HTTPS proxy.
+        </li>
+        <li>
+          <strong>No AI Training:</strong> Under Google Gemini API Paid Tier terms, quest photos
+          are <strong>never used to train or improve AI models</strong>.
+        </li>
+        <li>
+          <strong>Ephemeral Processing (0-Second AI Retention):</strong> Before upload, images are
+          resized on-device and all EXIF metadata (GPS coordinates, timestamps, camera model) are
+          stripped. Our server proxy processes images solely in volatile memory to return a JSON
+          result and discards them immediately — AI-checked photos are not stored on our servers.
+        </li>
+        <li>
+          <strong>No Faces or People:</strong> Photo Quests are strictly for rooms and objects.
+          The camera warns users not to photograph faces, and the AI automatically rejects images
+          containing identifiable faces or people.
+        </li>
+        <li>
+          <strong>Manual Review &amp; Appeals (24-Hour Max TTL):</strong> When a photo is sent to
+          a linked parent for manual review or appeal, a compact EXIF-stripped JPEG thumbnail
+          (max 64 KB) is stored temporarily in our EU database (<code>eu-central-1</code>). It is
+          <strong>deleted immediately</strong> when the parent approves or rejects it, and any
+          unresolved image is automatically cleared after <strong>24 hours</strong>.
+        </li>
+        <li>
+          <strong>In-App AI Feedback Reports:</strong> If a user taps &ldquo;Report AI
+          result,&rdquo; only text feedback (<code>quest_title</code>, <code>ai_feedback</code>,
+          <code>reason</code>, <code>locale</code>) is logged for quality review — no photos are
+          attached or stored.
+        </li>
+        <li>
+          <strong>One-Click Deletion:</strong> You can disable AI mode anytime and tap
+          <em>&ldquo;Delete all quest photos &amp; data&rdquo;</em> inside the Motivation tab to
+          permanently erase all reference photos and pending submissions.
+        </li>
+      </ul>
 
       <h2>4. Purchases &amp; Security</h2>
       <p>
