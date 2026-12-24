@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NotSoma — Break the Scroll. Reclaim Reality.</title>
+    <meta
+      name="description"
+      content="NotSoma helps adults and teens (13+) pause distracting apps, protect daily focus budgets, and earn extra screen time through real-world actions. Privacy-first, zero ad trackers."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NotSoma — Break the Scroll. Reclaim Reality." />
+    <meta
+      property="og:description"
+      content="Escape the dopamine loop. Lock distractions strictly and earn extra screen time by moving in real life."
+    />
+    <meta property="og:image" content="https://notsoma.com/assets/og.png" />
+    <meta property="og:url" content="https://notsoma.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="index.html">
+          <img src="assets/icon.png" alt="NotSoma icon" />
+          <span>NotSoma</span>
+        </a>
+        <nav class="nav-links">
+          <a class="active" href="index.html" data-en="Home" data-ru="Главная">Home</a>
+          <a href="#preview" data-en="Preview" data-ru="Экраны">Preview</a>
+          <a href="privacy.html" data-en="Privacy Policy" data-ru="Конфиденциальность">Privacy Policy</a>
+          <a href="support.html" data-en="Support" data-ru="Поддержка">Support</a>
+          <a href="delete-data.html" data-en="Delete Data" data-ru="Удаление данных">Delete Data</a>
+          <button class="lang-btn" id="langToggle" type="button">RU</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div class="hero-icon-wrap">
+          <img class="hero-icon" src="assets/icon.png" alt="NotSoma app icon" />
+        </div>
+        <div
+          class="badge"
+          data-en="iOS &amp; Android · 10 Languages · On-Device Privacy"
+          data-ru="iOS и Android · 10 языков · Локальная приватность"
+        >
+          iOS &amp; Android · 10 Languages · On-Device Privacy
+        </div>
+        <h1>
+          <span data-en="Break the scroll." data-ru="Разорви ленту.">Break the scroll.</span><br />
+          <span class="grad-text" data-en="Reclaim reality." data-ru="Верни реальность.">Reclaim reality.</span>
+        </h1>
+        <p
+          class="lead"
+          data-en="NotSoma sets one honest shared daily budget across social media, video, games, and browsers. Need more time? Earn bonus minutes offline by scanning a home item, walking, or reaching a real GPS point."
+          data-ru="NotSoma задаёт единый честный лимит на соцсети, видео, игры и браузеры. Нужно больше времени? Заработайте бонусные минуты офлайн: сканом предмета дома, шагами или прогулкой до точки по GPS."
+        >
+          NotSoma sets one honest shared daily budget across social media, video, games, and
+          browsers. Need more time? Earn bonus minutes offline by scanning a home item, walking, or
+          reaching a real GPS point.
+        </p>
+        <div class="cta-row">
+          <a
+            class="btn btn-primary"
+            href="#preview"
+            data-en="App Store &amp; Google Play — Coming Soon"
+            data-ru="App Store и Google Play — скоро"
+            >App Store &amp; Google Play — Coming Soon</a
+          >
+          <a
+            class="btn"
+            href="mailto:support@notsoma.com"
+            data-en="Contact Support"
+            data-ru="Написать в поддержку"
+            >Contact Support</a
+          >
+        </div>
+      </section>
+
+      <section class="section" id="preview">
+        <div class="section-head">
+          <div class="pill" data-en="Inside NotSoma" data-ru="Внутри NotSoma">Inside NotSoma</div>
+          <h2 data-en="Designed to stop doomscrolling softly" data-ru="Создано, чтобы спокойно остановить скролл">
+            Designed to stop doomscrolling softly
+          </h2>
+          <p
+            data-en="Tap any screen to inspect it up close. Switch EN / RU in the top bar."
+            data-ru="Нажмите на любой экран, чтобы открыть его крупнее. Переключатель EN / RU сверху."
+          >
+            Tap any screen to inspect it up close. Switch EN / RU in the top bar.
+          </p>
+        </div>
+
+        <div class="screens-grid" id="screensGrid">
+          <button class="screen-card" type="button" data-idx="01" aria-label="Reclaim your time">
+            <img src="assets/screens/en/01.jpg" alt="NotSoma Home Screen" loading="lazy" />
+          </button>
+          <button class="screen-card" type="button" data-idx="02" aria-label="Stop shield">
+            <img src="assets/screens/en/02.jpg" alt="NotSoma Focus Shield" loading="lazy" />
+          </button>
+          <button class="screen-card" type="button" data-idx="03" aria-label="Strict lock">
+            <img src="assets/screens/en/03.jpg" alt="NotSoma Strict Lock" loading="lazy" />
+          </button>
+          <button class="screen-card" type="button" data-idx="04" aria-label="Earn time in real life">
+            <img src="assets/screens/en/04.jpg" alt="NotSoma Motivation Rewards" loading="lazy" />
+          </button>
+          <button class="screen-card" type="button" data-idx="05" aria-label="Privacy and 10 languages">
+            <img src="assets/screens/en/05.jpg" alt="NotSoma Privacy and Languages" loading="lazy" />
+          </button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="brain-box">
+          <div class="brain-stage-view">
+            <div class="brain-ring" id="brainRing" style="--pct: 100; --ring-color: #ffe082">
+              <div class="brain-ring-inner">
+                <img id="brainImg" src="assets/brains/stage-0.png" alt="Focus energy state" />
+              </div>
+            </div>
+            <div class="brain-pct" id="brainStatus">Charged · 100%</div>
+          </div>
+
+          <div class="brain-controls">
+            <div class="pill" data-en="Live Break Pings" data-ru="Живые напоминания">Live Break Pings</div>
+            <h3
+              data-en="Feel your focus energy fade before the hour vanishes"
+              data-ru="Почувствуй усталость мозга раньше, чем исчезнет час"
+            >
+              Feel your focus energy fade before the hour vanishes
+            </h3>
+            <p
+              data-en="Drag the slider to preview all 9 stages. During scrolling, NotSoma gently reminds you at your chosen percentage interval (5% / 10% / 20% / 30%)."
+              data-ru="Подвигайте ползунок, чтобы увидеть все 9 стадий. Во время скролла NotSoma мягко напоминает о перерыве через выбранный процент лимита (5% / 10% / 20% / 30%)."
+            >
+              Drag the slider to preview all 9 stages. During scrolling, NotSoma gently reminds you
+              at your chosen percentage interval (5% / 10% / 20% / 30%).
+            </p>
+            <input
+              class="brain-slider"
+              id="brainSlider"
+              type="range"
+              min="0"
+              max="8"
+              step="1"
+              value="0"
+              aria-label="Brain energy stage"
+            />
+            <div class="brain-strip" id="brainStrip"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="grid">
+          <article class="card">
+            <div class="pill" data-en="Smart Limits" data-ru="Умные лимиты">Smart Limits</div>
+            <h3 data-en="Shared budget &amp; quiet hours" data-ru="Общий лимит и тихие часы">
+              Shared budget &amp; quiet hours
+            </h3>
+            <p
+              data-en="Stop hopping from TikTok to Reels or Shorts. Group distracting apps in 2×2 folders, add optional extra time per app, and launch 25–60 min focus sessions in one tap."
+              data-ru="Один общий бюджет не даёт перепрыгнуть из TikTok в Reels или Shorts. Папки 2×2, доп. время на нужные приложения и фокус-сессии в одно нажатие."
+            >
+              Stop hopping from TikTok to Reels or Shorts. Group distracting apps in 2×2 folders,
+              add optional extra time per app, and launch 25–60 min focus sessions in one tap.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="pill" data-en="Reality = Currency" data-ru="Офлайн-действия">Reality = Currency</div>
+            <h3 data-en="Earn time with real movement" data-ru="Бонусное время за действия">
+              Earn time with real movement
+            </h3>
+            <p
+              data-en="Scan a barcode or household item offline, walk with the built-in hardware step counter, or check in at a saved GPS point. Zero cloud AI APIs and zero photo uploads."
+              data-ru="Сканируйте штрихкод или предмет дома офлайн, зарабатывайте минуты шагами с датчика телефона или прогулкой до точки GPS. Никакой загрузки фото в облако."
+            >
+              Scan a barcode or household item offline, walk with the built-in hardware step
+              counter, or check in at a saved GPS point. Zero cloud AI APIs and zero photo uploads.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="pill" data-en="Anti-Relapse" data-ru="Защита от срывов">Anti-Relapse</div>
+            <h3 data-en="Trust PIN &amp; Strict Lock" data-ru="PIN-код и Строгий замок">
+              Trust PIN &amp; Strict Lock
+            </h3>
+            <p
+              data-en="The 4-digit Trust Lock PIN is free forever — forgot it? Recovery reveals 1 digit per day (4 days total). Pro unlocks 24h / 3d / 7d strict lock and NotSoma Family."
+              data-ru="4-значный PIN бесплатен навсегда — восстановление открывает по 1 цифре в день (4 дня). Pro открывает строгий замок на 24 ч / 3 дн / 7 дн и NotSoma Family."
+            >
+              The 4-digit Trust Lock PIN is free forever — forgot it? Recovery reveals 1 digit per
+              day (4 days total). Pro unlocks 24h / 3d / 7d strict lock and NotSoma Family.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="pill" data-en="On-Device Privacy" data-ru="Локальная приватность">
+              On-Device Privacy
+            </div>
+            <h3 data-en="No ad trackers, no data sales" data-ru="Без трекеров и продажи данных">
+              No ad trackers, no data sales
+            </h3>
+            <p
+              data-en="Uses official Apple Screen Time APIs (FamilyControls) on iOS and minimal AccessibilityService API package detection on Android (canRetrieveWindowContent=false). Critical system apps stay open."
+              data-ru="На iOS использует официальный Screen Time API (FamilyControls), на Android — минимальную проверку имени пакета (canRetrieveWindowContent=false). Звонки, банки, карты и камера всегда открыты."
+            >
+              Uses official Apple Screen Time APIs (FamilyControls) on iOS and minimal
+              AccessibilityService API package detection on Android (canRetrieveWindowContent=false).
+              Critical system apps stay open.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cipher">
+        <h2 data-en="Why NotSoma?" data-ru="Почему NotSoma?">Why NotSoma?</h2>
+        <p
+          data-en="In Brave New World, Soma was the numbing dose that kept people passive. NotSoma is refusing the algorithmic scroll dose. Look closely at our icon: the diamond cage looks huge — yet you are the luminous point in the center that slips right through it."
+          data-ru="В романе «О дивный новый мир» сома была дозой, которая усыпляла людей. NotSoma — это отказ от бесконечной дозы ленты. Присмотритесь к иконке: решётка кажется огромной, но Вы — яркая точка в центре, которая спокойно проходит сквозь неё."
+        >
+          In Brave New World, Soma was the numbing dose that kept people passive. NotSoma is
+          refusing the algorithmic scroll dose. Look closely at our icon: the diamond cage looks
+          huge — yet you are the luminous point in the center that slips right through it.
+        </p>
+        <div class="langs">
+          <span class="lang-chip">EN</span>
+          <span class="lang-chip">RU</span>
+          <span class="lang-chip">UK</span>
+          <span class="lang-chip">DE</span>
+          <span class="lang-chip">FR</span>
+          <span class="lang-chip">ES</span>
+          <span class="lang-chip">PT</span>
+          <span class="lang-chip">PL</span>
+          <span class="lang-chip">IT</span>
+          <span class="lang-chip">JA</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <div>© 2026 Appsolvik · <a href="mailto:support@notsoma.com">support@notsoma.com</a></div>
+        <div class="footer-links">
+          <a href="privacy.html" data-en="Privacy Policy" data-ru="Конфиденциальность">Privacy Policy</a>
+          <a href="support.html" data-en="Support" data-ru="Поддержка">Support</a>
+          <a href="delete-data.html" data-en="Delete Data" data-ru="Удаление данных">Delete Data</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="NotSoma screenshot" />
+    </div>
+
+    <script>
+      (function () {
+        var STAGES = [
+          { pct: 100, color: '#ffe082', en: 'Charged · 100%', ru: 'Заряжен · 100%' },
+          { pct: 88, color: '#ffd166', en: 'Energized · 88%', ru: 'Бодрый · 88%' },
+          { pct: 75, color: '#ffb347', en: 'Focused · 75%', ru: 'В фокусе · 75%' },
+          { pct: 62, color: '#ffa25b', en: 'Warming down · 62%', ru: 'Чуть устал · 62%' },
+          { pct: 50, color: '#b695f8', en: 'Tired · 50%', ru: 'Устал · 50%' },
+          { pct: 38, color: '#9c7bf0', en: 'Heavy eyes · 38%', ru: 'Клонит в сон · 38%' },
+          { pct: 25, color: '#ff6b5b', en: 'Drained · 25%', ru: 'Без сил · 25%' },
+          { pct: 12, color: '#ef4444', en: 'Burned out · 12%', ru: 'Выжат · 12%' },
+          { pct: 0, color: '#6b6788', en: 'Depleted · 0%', ru: 'Разряжен · 0%' }
+        ];
+
+        var browserLang = (navigator.language || 'en').toLowerCase();
+        var lang = browserLang.indexOf('ru') === 0 || browserLang.indexOf('uk') === 0 ? 'ru' : 'en';
+        var stageIdx = 0;
+
+        var langBtn = document.getElementById('langToggle');
+        var brainSlider = document.getElementById('brainSlider');
+        var brainImg = document.getElementById('brainImg');
+        var brainRing = document.getElementById('brainRing');
+        var brainStatus = document.getElementById('brainStatus');
+        var brainStrip = document.getElementById('brainStrip');
+        var screenButtons = document.querySelectorAll('.screen-card');
+        var lightbox = document.getElementById('lightbox');
+        var lightboxImg = document.getElementById('lightboxImg');
+        var lightboxClose = document.getElementById('lightboxClose');
+
+        for (var i = 0; i < STAGES.length; i++) {
+          (function (idx) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'brain-thumb' + (idx === 0 ? ' active' : '');
+            b.setAttribute('aria-label', STAGES[idx].en);
+            var im = document.createElement('img');
+            im.src = 'assets/brains/stage-' + idx + '.png';
+            im.alt = '';
+            b.appendChild(im);
+            b.addEventListener('click', function () {
+              setStage(idx);
+            });
+            brainStrip.appendChild(b);
+          })(i);
+        }
+
+        function setStage(idx) {
+          stageIdx = idx;
+          var s = STAGES[idx];
+          brainSlider.value = String(idx);
+          brainImg.src = 'assets/brains/stage-' + idx + '.png';
+          brainRing.style.setProperty('--pct', String(s.pct));
+          brainRing.style.setProperty('--ring-color', s.color);
+          brainStatus.textContent = s[lang];
+          var thumbs = brainStrip.querySelectorAll('.brain-thumb');
+          for (var j = 0; j < thumbs.length; j++) {
+            thumbs[j].classList.toggle('active', j === idx);
+          }
+        }
+
+        function applyLang() {
+          document.documentElement.lang = lang;
+          langBtn.textContent = lang === 'en' ? 'RU' : 'EN';
+          var nodes = document.querySelectorAll('[data-en][data-ru]');
+          for (var k = 0; k < nodes.length; k++) {
+            nodes[k].textContent = nodes[k].getAttribute('data-' + lang);
+          }
+          for (var m = 0; m < screenButtons.length; m++) {
+            var idx = screenButtons[m].getAttribute('data-idx');
+            var img = screenButtons[m].querySelector('img');
+            img.src = 'assets/screens/' + lang + '/' + idx + '.jpg';
+          }
+          setStage(stageIdx);
+        }
+
+        langBtn.addEventListener('click', function () {
+          lang = lang === 'en' ? 'ru' : 'en';
+          applyLang();
+        });
+
+        brainSlider.addEventListener('input', function () {
+          setStage(Number(brainSlider.value));
+        });
+
+        for (var n = 0; n < screenButtons.length; n++) {
+          (function (btn) {
+            btn.addEventListener('click', function () {
+              lightboxImg.src = btn.querySelector('img').src;
+              lightbox.classList.add('open');
+            });
+          })(screenButtons[n]);
+        }
+
+        function closeLightbox() {
+          lightbox.classList.remove('open');
+          lightboxImg.src = '';
+        }
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeLightbox();
+        });
+
+        applyLang();
+      })();
+    </script>
+  </body>
+</html>

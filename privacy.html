@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — NotSoma</title>
+    <meta
+      name="description"
+      content="Privacy Policy for NotSoma: Screen Time & Focus (iOS and Android) operated by Appsolvik."
+    />
+    <meta property="og:image" content="https://notsoma.com/assets/og.png" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="index.html">
+          <img src="assets/icon.png" alt="NotSoma icon" />
+          <span>NotSoma</span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a class="active" href="privacy.html">Privacy Policy</a>
+          <a href="support.html">Support</a>
+          <a href="delete-data.html">Delete Data</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap doc">
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Last updated: December 24, 2026 · App: <strong>NotSoma: Screen Time &amp; Focus</strong>
+        (<code>com.appsolvik.notsoma</code>) · Developer: <strong>Appsolvik</strong> · Contact:
+        <a href="mailto:support@notsoma.com">support@notsoma.com</a>
+      </p>
+
+      <div class="callout">
+        <strong>Short summary:</strong> NotSoma is built to keep your screen-time data on your
+        device. We do not sell data, do not display ads, do not use third-party tracking SDKs, and
+        never upload your app list, Screen Time tokens, messages, photos, step counts, or GPS
+        history to our servers.
+      </div>
+
+      <h2>1. Audience (13+ Only)</h2>
+      <p>
+        NotSoma is designed for adults and teens aged <strong>13 and older</strong>. We do not
+        knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>2. Data That Stays Strictly On Your Device</h2>
+      <ul>
+        <li>
+          <strong>Apple Screen Time APIs (iOS):</strong> NotSoma uses
+          <code>FamilyControls</code>, <code>ManagedSettings</code>, and
+          <code>DeviceActivity</code> strictly on-device. Opaque app tokens
+          (<code>FamilyActivitySelection</code>), schedules, quiet hours, and shield strings are
+          stored locally inside our App Group container (<code>group.com.appsolvik.notsoma</code>)
+          solely to display your chosen shields and reminders.
+        </li>
+        <li>
+          <strong>Android Permissions &amp; AccessibilityService API:</strong>
+          <ul>
+            <li>
+              <code>AccessibilityService API</code>: reads only the foreground package name on
+              <code>TYPE_WINDOW_STATE_CHANGED</code> to show your focus shield or optional break
+              reminder for apps you chose to limit. <code>canRetrieveWindowContent</code> is set to
+              <code>false</code>. NotSoma <strong>never</strong> reads screen text, messages,
+              passwords, keystrokes, or financial details, and never taps on your behalf.
+            </li>
+            <li>
+              <code>QUERY_ALL_PACKAGES</code> &amp; <code>PACKAGE_USAGE_STATS</code>: used only
+              locally to group installed apps into folders and count daily usage/opens accurately.
+            </li>
+            <li>
+              <code>SYSTEM_ALERT_WINDOW</code>: used solely to render the voluntary focus shield
+              and break reminder overlay over apps you selected.
+            </li>
+            <li>
+              NotSoma does <strong>not</strong> use <code>BIND_DEVICE_ADMIN</code>,
+              <code>ACCESS_BACKGROUND_LOCATION</code>,
+              <code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>, <code>FOREGROUND_SERVICE</code>,
+              or <code>RECORD_AUDIO</code>.
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>Physical Activity / Step Counter (non-medical):</strong> When you enable the
+          optional Motivation step reward, NotSoma reads step counts from
+          <code>CoreMotion</code> (<code>CMPedometer</code> on iOS) or
+          <code>Sensor.TYPE_STEP_COUNTER</code> / <code>ACTIVITY_RECOGNITION</code> (on Android).
+          Step data never leaves your device and is never used for medical advice, diagnostics, or
+          advertising.
+        </li>
+        <li>
+          <strong>Offline Camera (Barcode &amp; Object Photo):</strong> Used strictly on-device to
+          scan a barcode or compare a compact 16×16 color hash locally. Photos are never uploaded to
+          any server. No microphone access is requested.
+        </li>
+        <li>
+          <strong>Foreground GPS Check-In:</strong> Location is accessed <em>only</em> while the
+          app is open and you tap to save or verify a GPS bonus point. Coordinates remain stored on
+          your device and are never tracked in the background.
+        </li>
+        <li>
+          <strong>Trust Lock PIN:</strong> Stored locally on-device as a salted hash.
+        </li>
+      </ul>
+
+      <h2>3. Optional Cloud Sync — NotSoma Family</h2>
+      <p>
+        NotSoma works completely offline without an account. Only if you
+        <strong>voluntarily</strong> link two consenting phones using
+        <strong>NotSoma Family</strong> does the app exchange the minimal technical data required
+        for pairing and remote focus commands over encrypted HTTPS with our Supabase database hosted
+        in the European Union (<code>eu-central-1</code>):
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Data item</th>
+            <th>Purpose</th>
+            <th>Shared with third parties?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Temporary 6-digit pairing code</td>
+            <td>One-time link between two opted-in phones (short expiration)</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td>Device label (e.g. model name)</td>
+            <td>Identify the linked phone inside NotSoma Family</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td>Limit / focus command &amp; active status heartbeat</td>
+            <td>Apply remote focus/limit rules and alert if protection is turned off</td>
+            <td>No</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Even in NotSoma Family mode, your installed app lists, Screen Time tokens, step counts,
+        barcodes/photos, PIN codes, and GPS coordinates are <strong>never</strong> transmitted.
+      </p>
+
+      <h2>4. Purchases &amp; Security</h2>
+      <p>
+        Subscriptions are processed directly by Apple App Store or Google Play (we never see your
+        payment card details). Cloud connections use TLS encryption, and Android cloud backups are
+        disabled (<code>allowBackup="false"</code>).
+      </p>
+
+      <h2>5. Your Rights (GDPR, CCPA &amp; Deletion)</h2>
+      <p>
+        You may access, export, unlink, or delete your data at any time. See step-by-step
+        instructions on our <a href="delete-data.html">Data Deletion page</a> or email
+        <a href="mailto:support@notsoma.com">support@notsoma.com</a>. We respond and complete valid
+        requests within 48 hours (and always within statutory GDPR/CCPA timelines).
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If we update this Privacy Policy, we will post the new version here and update the "Last
+        updated" date above.
+      </p>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <div>© 2026 Appsolvik · <a href="mailto:support@notsoma.com">support@notsoma.com</a></div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+          <a href="delete-data.html">Delete Data</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

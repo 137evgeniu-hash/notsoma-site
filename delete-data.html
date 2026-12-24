@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Delete Data — NotSoma</title>
+    <meta
+      name="description"
+      content="How to delete local and optional NotSoma Family cloud data."
+    />
+    <meta property="og:image" content="https://notsoma.com/assets/og.png" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="index.html">
+          <img src="assets/icon.png" alt="NotSoma icon" />
+          <span>NotSoma</span>
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="support.html">Support</a>
+          <a class="active" href="delete-data.html">Delete Data</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap doc">
+      <h1>Data Deletion Instructions</h1>
+      <p class="meta">
+        Applies to <strong>NotSoma: Screen Time &amp; Focus</strong> (<code>com.appsolvik.notsoma</code>)
+        by <strong>Appsolvik</strong>.
+      </p>
+
+      <h2>1. Local On-Device Data (Instant)</h2>
+      <p>
+        NotSoma stores your limits, schedules, daily statistics, Trust Lock PIN hash, offline
+        barcode/photo hashes, saved GPS points, and step rewards locally on your phone (Android
+        cloud backups are disabled).
+      </p>
+      <ul>
+        <li>
+          <strong>Uninstalling NotSoma</strong> immediately and permanently deletes all local app
+          data from your device.
+        </li>
+        <li>
+          On Android, you can also clear data without uninstalling via
+          <strong>Settings → Apps → NotSoma → Storage → Clear storage</strong>.
+        </li>
+      </ul>
+
+      <h2>2. Optional NotSoma Family Cloud Pairing</h2>
+      <p>
+        If you voluntarily linked two phones using <strong>NotSoma Family</strong>, our EU Supabase
+        database (<code>eu-central-1</code>) stores only the temporary pairing code, device label,
+        active focus/limit command, and permission heartbeat status.
+      </p>
+      <ol>
+        <li>
+          <strong>In the app:</strong> Open <strong>Protection → NotSoma Family</strong> and tap
+          <strong>Unlink device</strong> (or use the 15-minute undo button on a newly linked
+          device).
+        </li>
+        <li>
+          <strong>By email request:</strong> Send an email to
+          <a href="mailto:support@notsoma.com?subject=NotSoma%20Data%20Deletion%20Request"
+            >support@notsoma.com</a
+          >
+          with the subject <code>NotSoma Data Deletion Request</code> and include the 6-digit
+          pairing code (if still visible) or device label.
+        </li>
+      </ol>
+
+      <div class="callout">
+        We permanently delete valid NotSoma Family cloud pairing records within
+        <strong>48 hours</strong> and send a confirmation reply. No residual app lists, photos,
+        step counts, or GPS coordinates exist on our servers.
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <div>© 2026 Appsolvik · <a href="mailto:support@notsoma.com">support@notsoma.com</a></div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="support.html">Support</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
