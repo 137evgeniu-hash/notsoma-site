@@ -75,10 +75,33 @@
         </li>
       </ol>
 
+      <h2>3. Optional Photo Quests Data</h2>
+      <p>
+        If you enable optional <strong>Photo Quests</strong>:
+      </p>
+      <ul>
+        <li>
+          <strong>Opt-in AI verification:</strong> Photos are resized and stripped of EXIF metadata
+          on-device, processed solely in volatile memory to return a JSON check result, and
+          discarded immediately (0-second server retention).
+        </li>
+        <li>
+          <strong>Manual parent review / appeals:</strong> A compact EXIF-stripped JPEG thumbnail
+          (max 64 KB) is stored temporarily in our EU database (<code>eu-central-1</code>). It is
+          deleted immediately once the parent approves or rejects it, and any unresolved image is
+          automatically cleared after <strong>24 hours</strong>.
+        </li>
+        <li>
+          <strong>One-click deletion:</strong> Open the <strong>Motivation</strong> tab inside
+          NotSoma and tap <strong>Delete all quest photos &amp; data</strong> at any time to
+          permanently erase all reference photos and pending submissions.
+        </li>
+      </ul>
+
       <div class="callout">
         We permanently delete valid NotSoma Family cloud pairing records within
-        <strong>48 hours</strong> and send a confirmation reply. No residual app lists, photos,
-        step counts, or GPS coordinates exist on our servers.
+        <strong>48 hours</strong> and send a confirmation reply. No app lists, step history, GPS
+        coordinates, or permanent photo archives exist on our servers.
       </div>
     </main>
 
